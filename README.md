@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # Brown and Crawford's Five Families Around a Well (Lean 4.37.1)
 
 Standalone, zero-import Lean `4.37.1` formalization targeting `google-deepmind/formal-conjectures#12827` (Brown and Crawford's *Five Families Around a Well*: derangement-factorial GCD problem).
